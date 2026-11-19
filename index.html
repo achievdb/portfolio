@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Mijn portfolio</title>
+    <meta
+      name="description"
+      content="Mijn portfolio met projecten die ik maak tijdens mijn IT-opleiding."
+    />
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-900">
+    <header
+      class="sticky top-0 z-10 flex flex-wrap items-center justify-between bg-slate-900 p-3 text-white lg:fixed lg:inset-y-0 lg:left-0 lg:block lg:w-64"
+    >
+      <a
+        href="index.html"
+        class="flex items-center gap-3 px-2 py-2 text-xl font-bold lg:mb-10 lg:mt-4"
+      >
+        <svg aria-hidden="true" width="42" height="42" viewBox="0 0 48 48">
+          <rect x="2" y="2" width="27" height="27" fill="#3b82f6" />
+          <rect x="18" y="17" width="27" height="27" fill="#93c5fd" />
+        </svg>
+        Mijn portfolio
+      </a>
+      <input type="checkbox" id="menu" class="peer sr-only" />
+      <label
+        for="menu"
+        class="cursor-pointer rounded border border-blue-400 px-3 py-2 peer-focus:ring-2 peer-focus:ring-blue-300 lg:hidden"
+        >☰ Menu</label
+      >
+      <nav
+        class="hidden w-full peer-checked:block lg:block"
+        aria-label="Hoofdmenu"
+      >
+        <ul>
+          <li>
+            <a
+              href="index.html"
+              aria-current="page"
+              class="flex items-center gap-4 rounded-lg px-3 py-3 text-white hover:bg-blue-500 bg-blue-500"
+              ><svg
+                aria-hidden="true"
+                class="h-6 w-6 shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m3 10 9-7 9 7" />
+                <path d="M5 9v12h14V9" />
+                <path d="M9 21v-7h6v7" /></svg
+              ><span>Home</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="portfolio.html"
+              class="flex items-center gap-4 rounded-lg px-3 py-3 text-white hover:bg-blue-500"
+              ><svg
+                aria-hidden="true"
+                class="h-6 w-6 shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                /></svg
+              ><span>Portfolio</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="project.html"
+              class="flex items-center gap-4 rounded-lg px-3 py-3 text-white hover:bg-blue-500"
+              ><svg
+                aria-hidden="true"
+                class="h-6 w-6 shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m8 5-6 7 6 7" />
+                <path d="m16 5 6 7-6 7" />
+                <path d="m14 3-4 18" /></svg
+              ><span>Project</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="contact.html"
+              class="flex items-center gap-4 rounded-lg px-3 py-3 text-white hover:bg-blue-500"
+              ><svg
+                aria-hidden="true"
+                class="h-6 w-6 shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m2 6 10 7 10-7" /></svg
+              ><span>Contact</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <div class="flex min-h-screen flex-col lg:ml-64">
+      <main class="inhoud mx-auto w-full flex-1 px-5 py-6 lg:px-8">
+        <section class="mb-5">
+          <h1 class="mb-3 text-3xl font-bold lg:text-4xl">
+            Welkom op mijn portfolio
+          </h1>
+          <p class="mb-5 text-lg">
+            Hoi! Ik volg een opleiding in IT. We leren onder andere HTML, CSS en
+            Tailwind. Op mijn website wil ik laten zien wat ik in de lessen
+            maak. Ik ben nog aan het leren, maar vind het leuk om websites te
+            maken.
+          </p>
+          <a
+            href="portfolio.html"
+            class="inline-block rounded-md bg-blue-600 px-5 py-3 font-semibold text-white hover:bg-blue-700"
+            >Bekijk mijn projecten</a
+          >
+        </section>
+        <section
+          class="overzicht mb-6 flex flex-col gap-4 rounded-lg border-2 border-blue-500 p-5 lg:flex-row lg:items-center"
+          aria-label="Over mij"
+        >
+          <div class="flex-1">
+            <h2 class="text-2xl font-bold">Over mij</h2>
+            <p>Ik ben een IT-student en ik leer nog elke week bij.</p>
+          </div>
+          <div class="lg:border-l-2 lg:border-blue-500 lg:pl-6">
+            <h3 class="mb-2 font-bold">Wat ik al leer</h3>
+            <ul class="flex flex-wrap gap-2">
+              <li
+                class="rounded border border-blue-600 bg-blue-50 px-3 py-1 text-blue-700"
+              >
+                HTML
+              </li>
+              <li
+                class="rounded border border-blue-600 bg-blue-50 px-3 py-1 text-blue-700"
+              >
+                CSS
+              </li>
+              <li
+                class="rounded border border-blue-600 bg-blue-50 px-3 py-1 text-blue-700"
+              >
+                Tailwind
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section aria-label="Mijn zes projecten">
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <article class="rounded-lg border-2 border-blue-500 bg-white p-3">
+              <img
+                src="images/webwiz-netwerk.jpg"
+                alt="Foto van een netwerkkast met blauwe netwerkkabels"
+                width="900"
+                height="705"
+                class="aspect-[16/6] w-full rounded object-cover"
+              />
+              <h2 class="my-2 text-xl font-bold">Project 1</h2>
+
+              <a
+                href="project.html"
+                class="inline-block rounded-md border-2 border-blue-600 px-4 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+                >Bekijk project</a
+              >
+            </article>
+            <article class="rounded-lg border-2 border-blue-500 bg-white p-3">
+              <img
+                src="images/placeholder-foto.svg"
+                alt="Tijdelijke afbeelding voor Project 2"
+                width="960"
+                height="360"
+                class="aspect-[16/6] w-full rounded object-cover"
+              />
+              <h2 class="my-2 text-xl font-bold">Project 2</h2>
+
+              <a
+                href="project-2.html"
+                class="inline-block rounded-md border-2 border-blue-600 px-4 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+                >Bekijk project</a
+              >
+            </article>
+            <article class="rounded-lg border-2 border-blue-500 bg-white p-3">
+              <img
+                src="images/placeholder-laptop.svg"
+                alt="Tijdelijke afbeelding voor Project 3"
+                width="960"
+                height="360"
+                class="aspect-[16/6] w-full rounded object-cover"
+              />
+              <h2 class="my-2 text-xl font-bold">Project 3</h2>
+
+              <a
+                href="project-3.html"
+                class="inline-block rounded-md border-2 border-blue-600 px-4 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+                >Bekijk project</a
+              >
+            </article>
+            <article class="rounded-lg border-2 border-blue-500 bg-white p-3">
+              <img
+                src="images/placeholder-code.svg"
+                alt="Tijdelijke afbeelding voor Project 4"
+                width="960"
+                height="360"
+                class="aspect-[16/6] w-full rounded object-cover"
+              />
+              <h2 class="my-2 text-xl font-bold">Project 4</h2>
+
+              <a
+                href="project-4.html"
+                class="inline-block rounded-md border-2 border-blue-600 px-4 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+                >Bekijk project</a
+              >
+            </article>
+            <article class="rounded-lg border-2 border-blue-500 bg-white p-3">
+              <img
+                src="images/placeholder-foto.svg"
+                alt="Tijdelijke afbeelding voor Project 5"
+                width="960"
+                height="360"
+                class="aspect-[16/6] w-full rounded object-cover"
+              />
+              <h2 class="my-2 text-xl font-bold">Project 5</h2>
+
+              <a
+                href="project-5.html"
+                class="inline-block rounded-md border-2 border-blue-600 px-4 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+                >Bekijk project</a
+              >
+            </article>
+            <article class="rounded-lg border-2 border-blue-500 bg-white p-3">
+              <img
+                src="images/placeholder-laptop.svg"
+                alt="Tijdelijke afbeelding voor Project 6"
+                width="960"
+                height="360"
+                class="aspect-[16/6] w-full rounded object-cover"
+              />
+              <h2 class="my-2 text-xl font-bold">Project 6</h2>
+
+              <a
+                href="project-6.html"
+                class="inline-block rounded-md border-2 border-blue-600 px-4 py-1 font-semibold text-blue-700 hover:bg-blue-100"
+                >Bekijk project</a
+              >
+            </article>
+          </div>
+          <p class="mt-6">
+            <a
+              href="portfolio.html"
+              class="inline-block rounded-md bg-blue-600 px-5 py-3 font-semibold text-white hover:bg-blue-700"
+              >Alle projecten bekijken</a
+            >
+          </p>
+        </section>
+      </main>
+      <footer
+        class="border-t border-slate-200 px-5 py-4 text-sm text-slate-600 lg:px-8"
+      >
+        Mijn portfolio &nbsp;|&nbsp; 2026
+      </footer>
+    </div>
+  </body>
+</html>
