@@ -7,3 +7,24 @@ body {
 .overzicht {
   background-color: #e5efff;
 }
+
+.portfolio-menu .submenu {
+  display: none;
+  padding-left: 1rem;
+}
+.portfolio-menu:hover .submenu,
+.portfolio-menu:focus-within .submenu {
+  display: block;
+}
+nav a[aria-current="page"] {
+  background-color: #3b82f6;
+  font-weight: bold;
+}
+nav a:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: -2px;
+}
+#kaart {
+  height: 16rem;
+  z-index: 0;
+}

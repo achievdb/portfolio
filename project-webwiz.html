@@ -3,13 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Project 1 - Mijn portfolio</title>
+    <title>WebWiz - Mijn portfolio</title>
     <meta
       name="description"
-      content="Project 1: mijn opdracht over netwerken en bekabeling."
+      content="Een opdracht over het plannen van gestructureerde bekabeling voor een bedrijf."
     />
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/menu.js"></script>
   </head>
   <body class="bg-slate-50 text-slate-900">
     <header
@@ -56,7 +57,7 @@
               ><span>Home</span></a
             >
           </li>
-          <li>
+          <li class="portfolio-menu">
             <a
               href="portfolio.html"
               class="flex items-center gap-4 rounded-lg px-3 py-3 text-white hover:bg-blue-500"
@@ -75,27 +76,52 @@
                 /></svg
               ><span>Portfolio</span></a
             >
-          </li>
-          <li>
-            <a
-              href="project.html"
-              aria-current="page"
-              class="flex items-center gap-4 rounded-lg px-3 py-3 text-white hover:bg-blue-500 bg-blue-500"
-              ><svg
-                aria-hidden="true"
-                class="h-6 w-6 shrink-0"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m8 5-6 7 6 7" />
-                <path d="m16 5 6 7-6 7" />
-                <path d="m14 3-4 18" /></svg
-              ><span>Project</span></a
-            >
+
+            <ul class="submenu">
+              <li>
+                <a
+                  href="project-webwiz.html"
+                  class="block rounded px-3 py-2 hover:bg-blue-500"
+                  aria-current="page"
+                  >WebWiz</a
+                >
+              </li>
+              <li>
+                <a
+                  href="project-2.html"
+                  class="block rounded px-3 py-2 hover:bg-blue-500"
+                  >Project 2</a
+                >
+              </li>
+              <li>
+                <a
+                  href="project-3.html"
+                  class="block rounded px-3 py-2 hover:bg-blue-500"
+                  >Project 3</a
+                >
+              </li>
+              <li>
+                <a
+                  href="project-4.html"
+                  class="block rounded px-3 py-2 hover:bg-blue-500"
+                  >Project 4</a
+                >
+              </li>
+              <li>
+                <a
+                  href="project-5.html"
+                  class="block rounded px-3 py-2 hover:bg-blue-500"
+                  >Project 5</a
+                >
+              </li>
+              <li>
+                <a
+                  href="project-6.html"
+                  class="block rounded px-3 py-2 hover:bg-blue-500"
+                  >Project 6</a
+                >
+              </li>
+            </ul>
           </li>
           <li>
             <a
@@ -123,7 +149,7 @@
       <main class="inhoud mx-auto w-full flex-1 px-5 py-6 lg:px-8">
         <div class="mb-6">
           <p class="mb-1 font-bold text-blue-600">Project</p>
-          <h1 class="text-3xl font-bold lg:text-4xl">Project 1</h1>
+          <h1 class="text-3xl font-bold lg:text-4xl">WebWiz</h1>
         </div>
         <div class="grid grid-cols-1 items-start gap-6 xl:grid-cols-3">
           <div class="xl:col-span-2">
@@ -180,10 +206,9 @@
             <ul class="space-y-2">
               <li>
                 <a
-                  href="project.html"
-                  aria-current="page"
+                  href="project-webwiz.html"
                   class="block rounded border p-2 hover:border-blue-500 hover:bg-blue-100 border-blue-500 bg-blue-100"
-                  >Project 1</a
+                  >WebWiz</a
                 >
               </li>
               <li>

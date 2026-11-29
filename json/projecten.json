@@ -1,0 +1,44 @@
+[
+  {
+    "titel": "WebWiz",
+    "samenvatting": "Een opdracht over het plannen van gestructureerde bekabeling voor een bedrijf.",
+    "afbeelding": "images/webwiz-netwerk.jpg",
+    "alt": "Netwerkkast met switches en blauwe netwerkkabels",
+    "link": "project-webwiz.html"
+  },
+  {
+    "titel": "Project 2",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder-foto.svg",
+    "alt": "Tijdelijke afbeelding met een fotopictogram",
+    "link": "project-2.html"
+  },
+  {
+    "titel": "Project 3",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder-laptop.svg",
+    "alt": "Tijdelijke afbeelding met een laptop",
+    "link": "project-3.html"
+  },
+  {
+    "titel": "Project 4",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder-code.svg",
+    "alt": "Tijdelijke afbeelding met een codepictogram",
+    "link": "project-4.html"
+  },
+  {
+    "titel": "Project 5",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder-foto.svg",
+    "alt": "Tijdelijke afbeelding met een fotopictogram",
+    "link": "project-5.html"
+  },
+  {
+    "titel": "Project 6",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder-laptop.svg",
+    "alt": "Tijdelijke afbeelding met een laptop",
+    "link": "project-6.html"
+  }
+]
