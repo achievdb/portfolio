@@ -2,8 +2,10 @@
   {
     "titel": "WebWiz",
     "samenvatting": "Een opdracht over het plannen van gestructureerde bekabeling voor een bedrijf.",
-    "afbeelding": "images/webwiz-netwerk.jpg",
+    "afbeelding": "images/webwiz-netwerk.webp",
     "alt": "Netwerkkast met switches en blauwe netwerkkabels",
+    "width": 900,
+    "height": 705,
     "link": "project-webwiz.html"
   },
   {
@@ -11,6 +13,8 @@
     "samenvatting": "De nieuwste projecten komen weldra online.",
     "afbeelding": "images/placeholder-foto.svg",
     "alt": "Tijdelijke afbeelding met een fotopictogram",
+    "width": 960,
+    "height": 360,
     "link": "project-2.html"
   },
   {
@@ -18,6 +22,8 @@
     "samenvatting": "De nieuwste projecten komen weldra online.",
     "afbeelding": "images/placeholder-laptop.svg",
     "alt": "Tijdelijke afbeelding met een laptop",
+    "width": 960,
+    "height": 360,
     "link": "project-3.html"
   },
   {
@@ -25,6 +31,8 @@
     "samenvatting": "De nieuwste projecten komen weldra online.",
     "afbeelding": "images/placeholder-code.svg",
     "alt": "Tijdelijke afbeelding met een codepictogram",
+    "width": 960,
+    "height": 360,
     "link": "project-4.html"
   },
   {
@@ -32,6 +40,8 @@
     "samenvatting": "De nieuwste projecten komen weldra online.",
     "afbeelding": "images/placeholder-foto.svg",
     "alt": "Tijdelijke afbeelding met een fotopictogram",
+    "width": 960,
+    "height": 360,
     "link": "project-5.html"
   },
   {
@@ -39,6 +49,8 @@
     "samenvatting": "De nieuwste projecten komen weldra online.",
     "afbeelding": "images/placeholder-laptop.svg",
     "alt": "Tijdelijke afbeelding met een laptop",
+    "width": 960,
+    "height": 360,
     "link": "project-6.html"
   }
 ]

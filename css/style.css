@@ -28,3 +28,61 @@ nav a:focus-visible {
   height: 16rem;
   z-index: 0;
 }
+/* Donkere modus */
+
+.dark .overzicht {
+  background-color: #1e3a5f;
+}
+
+.dark .bg-white {
+  background-color: #1e293b;
+}
+
+.dark .bg-blue-50,
+.dark .bg-blue-100 {
+  background-color: #1e3a5f;
+}
+
+.dark .text-slate-600,
+.dark .text-gray-700 {
+  color: #cbd5e1;
+}
+
+.dark .text-blue-600,
+.dark .text-blue-700 {
+  color: #93c5fd;
+}
+
+.dark .border-slate-200,
+.dark .border-slate-300,
+.dark .border-gray-300 {
+  border-color: #475569;
+}
+
+.dark .border-slate-400 {
+  border-color: #64748b;
+}
+
+.dark .hover\:bg-blue-100:hover {
+  background-color: #334155;
+}
+
+.dark .bg-gray-200 {
+  background-color: #475569;
+}
+
+.dark .hover\:bg-gray-300:hover {
+  background-color: #64748b;
+}
+.dark body {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark .text-gray-900,
+.dark .text-gray-800 {
+  color: #f1f5f9;
+}

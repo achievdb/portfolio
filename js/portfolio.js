@@ -24,6 +24,8 @@ fetch("json/projecten.json")
       const afbeelding = kaartje.querySelector('[data-veld="afbeelding"]');
       afbeelding.src = project.afbeelding;
       afbeelding.alt = project.alt;
+      afbeelding.width = project.width;
+      afbeelding.height = project.height;
       const link = kaartje.querySelector('[data-veld="link"]');
       link.href = project.link;
       link.textContent = "Meer over " + project.titel;
