@@ -86,3 +86,62 @@ nav a:focus-visible {
 .dark .text-gray-800 {
   color: #f1f5f9;
 }
+
+#modus-knop {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid #94a3b8;
+  background-color: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #00000026;
+}
+
+#modus-knop:hover {
+  background-color: #e2e8f0;
+}
+
+.dark #modus-knop {
+  background-color: #1e293b;
+  color: #facc15;
+}
+
+.dark #modus-knop:hover {
+  background-color: #334155;
+}
+
+#modus-knop:focus-visible {
+  outline: 3px solid #3b82f6;
+  outline-offset: 3px;
+}
+
+/* Ruimte voorzien op kleinere schermen */
+
+@media (max-width: 1023px) {
+  body > header {
+    padding-right: 84px;
+  }
+
+  #modus-knop {
+    top: 12px;
+    right: 12px;
+  }
+}
+:focus-visible {
+  outline: 3px solid #2563eb !important;
+  outline-offset: 4px;
+}
+
+.dark :focus-visible {
+  outline-color: #93c5fd !important;
+}
