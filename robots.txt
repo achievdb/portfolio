@@ -7,4 +7,4 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://ahmed-abunaja.netlify.app/sitemap.xml
+Sitemap: https://ahmed-abunaja-portfolio.netlify.app/sitemap.xml
